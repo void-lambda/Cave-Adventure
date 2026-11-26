@@ -7,7 +7,7 @@ mkdir build
 
 javac -encoding UTF-8 -d build src\*.java
 if errorlevel 1 (
-    echo Ошибка компиляции!
+    echo Compilation failed!
     pause
     exit /b 1
 )
